@@ -18,5 +18,5 @@ Moshup, a place where concert goes can meet other interested in the same events.
 [Database Schema]: ./database-schema
 
 
-
+[Meetup]: https://www.meetup.com/
 
