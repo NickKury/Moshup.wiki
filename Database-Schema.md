@@ -21,7 +21,7 @@
 | content       | string    | not null              |
 | userId        | integer   | not null, foreign key |
 | genreId       | integer   | not null, foreign key |
-| dateId        | integer   | not null              |
+| date          | date      | not null              |
 | created_at    | datetime  | not null              |
 | updated-at    | datetime  | not null              |
 
@@ -46,7 +46,6 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| content       | string    | not null              |
 | userId        | integer   | not null, foreign key |
 | eventId       | integer   | not null, foreign key |
 
