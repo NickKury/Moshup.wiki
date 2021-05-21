@@ -12,7 +12,7 @@ Moshup, a place where concert goes can meet other interested in the same events.
 
 
 
-[Feature List]: ./MVP-Feature-List
+[Feature List]: ./Feature-List
 
 
 [Database Schema]: ./database-schema
